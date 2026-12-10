@@ -1,13 +1,13 @@
 # Alpine Image
 # Currently no new alpine image available --> some vulnerabilities are not fixed yet
-FROM alpine:3.24.1 AS vdirsyncer
+FROM alpine:3.25.0 AS vdirsyncer
 
 # Build Arguments
-ARG ALPINE_VERSION="3.24.1" \
-    IMAGE_VERSION="2.7.0" \
-    PYTHON_VERSION="3.14.7" \
-    PIP_VERSION="26.1.2" \
-    PIPX_VERSION="1.17.2" \
+ARG ALPINE_VERSION="3.25.0" \
+    IMAGE_VERSION="2.7.1" \
+    PYTHON_VERSION="3.14.11" \
+    PIP_VERSION="26.3.1" \
+    PIPX_VERSION="1.19.4" \
     VDIRSYNCER_VERSION="0.21.0"
 
 # Set shell options
