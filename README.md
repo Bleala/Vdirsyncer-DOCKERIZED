@@ -314,6 +314,20 @@ Feel free to create a PR with your changes and I will merge it, if it's ok.
 
 ## Versions
 
+**2.7.1 - 10.12.2026:**<br>
+
+* Update Alpine to 3.25.0<br>
+* Update Python to 3.14.11<br>
+* Update Pip to 26.3.1<br>
+* Update Pipx to 1.19.4<br>
+
+**Current Versions:**<br>
+
+* Vdirsyncer 0.21.0, Alpine 3.25.0, Python 3.14.11, Pip 26.3.1, Pipx 1.19.4
+
+<details>
+<summary>Old Version History</summary><br>
+
 **2.7.0 - 08.09.2026:**<br>
 
 * Thanks for over 100K Docker Hub (and over 30K GHCR) pulls!
@@ -322,13 +336,6 @@ Feel free to create a PR with your changes and I will merge it, if it's ok.
 * Update Python to 3.14.7<br>
 * Update Pip to 26.1.2<br>
 * Update Pipx to 1.17.1<br>
-
-**Current Versions:**<br>
-
-* Vdirsyncer 0.21.0, Alpine 3.24.1, Python 3.14.7, Pip 26.1.2, Pipx 1.17.2
-
-<details>
-<summary>Old Version History</summary><br>
 
 **2.6.1 - 03.03.2026:**<br>
 
